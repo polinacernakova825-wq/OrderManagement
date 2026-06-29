@@ -1,0 +1,11 @@
+C:\Projects\OrderManagement.API\OrderManagement.Domain\bin\Debug\net8.0\OrderManagement.Domain.deps.json
+C:\Projects\OrderManagement.API\OrderManagement.Domain\bin\Debug\net8.0\OrderManagement.Domain.dll
+C:\Projects\OrderManagement.API\OrderManagement.Domain\bin\Debug\net8.0\OrderManagement.Domain.pdb
+C:\Projects\OrderManagement.API\OrderManagement.Domain\obj\Debug\net8.0\OrderManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\OrderManagement.API\OrderManagement.Domain\obj\Debug\net8.0\OrderManagement.Domain.AssemblyInfoInputs.cache
+C:\Projects\OrderManagement.API\OrderManagement.Domain\obj\Debug\net8.0\OrderManagement.Domain.AssemblyInfo.cs
+C:\Projects\OrderManagement.API\OrderManagement.Domain\obj\Debug\net8.0\OrderManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Projects\OrderManagement.API\OrderManagement.Domain\obj\Debug\net8.0\OrderManagement.Domain.dll
+C:\Projects\OrderManagement.API\OrderManagement.Domain\obj\Debug\net8.0\refint\OrderManagement.Domain.dll
+C:\Projects\OrderManagement.API\OrderManagement.Domain\obj\Debug\net8.0\OrderManagement.Domain.pdb
+C:\Projects\OrderManagement.API\OrderManagement.Domain\obj\Debug\net8.0\ref\OrderManagement.Domain.dll

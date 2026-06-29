@@ -1,0 +1,15 @@
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\bin\Debug\net8.0\OrderManagement.Infrastructure.deps.json
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\bin\Debug\net8.0\OrderManagement.Infrastructure.dll
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\bin\Debug\net8.0\OrderManagement.Infrastructure.pdb
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\bin\Debug\net8.0\OrderManagement.Domain.dll
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\bin\Debug\net8.0\OrderManagement.Domain.pdb
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\obj\Debug\net8.0\OrderManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\obj\Debug\net8.0\OrderManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\obj\Debug\net8.0\OrderManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\obj\Debug\net8.0\OrderManagement.Infrastructure.AssemblyInfo.cs
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\obj\Debug\net8.0\OrderManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\obj\Debug\net8.0\OrderMan.FDF35C14.Up2Date
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\obj\Debug\net8.0\OrderManagement.Infrastructure.dll
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\obj\Debug\net8.0\refint\OrderManagement.Infrastructure.dll
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\obj\Debug\net8.0\OrderManagement.Infrastructure.pdb
+C:\Projects\OrderManagement.API\OrderManagement.Infrastructure\obj\Debug\net8.0\ref\OrderManagement.Infrastructure.dll
