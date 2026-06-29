@@ -1,0 +1,43 @@
+image: mcr.microsoft.com/dotnet/sdk:8.0
+
+stages:
+  - build
+  - test
+  - deploy
+
+cache:
+  paths:
+    - .nuget/packages/
+
+variables:
+  PROJECT_NAME: "OrderManagement.API"
+  TEST_PROJECT: "OrderManagement.Tests"
+
+build-job:
+  stage: build
+  script:
+    - echo "Сборка проекта..."
+    - dotnet restore --no-cache
+    - dotnet build -c Release --no-restore
+  artifacts:
+    paths:
+      - ./**/bin/Release/
+    expire_in: 1 hour
+
+test-job:
+  stage: test
+  script:
+    - echo "Запуск тестов..."
+    - dotnet test $TEST_PROJECT --no-restore --verbosity normal
+  dependencies:
+    - build-job
+
+deploy-job:
+  stage: deploy
+  script:
+    - echo "Развертывание завершено!"
+  dependencies:
+    - build-job
+  only:
+    - main
+  when: manual
