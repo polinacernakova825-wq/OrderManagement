@@ -15,10 +15,11 @@ variables:
 
 build-job:
   stage: build
+  tags: [dotnet]
   script:
-    - echo "РЎР±РѕСЂРєР° РїСЂРѕРµРєС‚Р°..."
-    - dotnet restore --no-cache
-    - dotnet build -c Release --no-restore
+    - echo "Сборка проекта..."
+    - dotnet restore $PROJECT_NAME/$PROJECT_NAME.csproj
+    - dotnet build $PROJECT_NAME/$PROJECT_NAME.csproj -c Release --no-restore
   artifacts:
     paths:
       - ./**/bin/Release/
@@ -26,16 +27,18 @@ build-job:
 
 test-job:
   stage: test
+  tags: [dotnet]
   script:
-    - echo "Р—Р°РїСѓСЃРє С‚РµСЃС‚РѕРІ..."
-    - dotnet test $TEST_PROJECT --no-restore --verbosity normal
+    - echo "Запуск тестов..."
+    - dotnet test $TEST_PROJECT/$TEST_PROJECT.csproj --no-restore --verbosity normal
   dependencies:
     - build-job
 
 deploy-job:
   stage: deploy
+  tags: [dotnet]
   script:
-    - echo "Р Р°Р·РІРµСЂС‚С‹РІР°РЅРёРµ Р·Р°РІРµСЂС€РµРЅРѕ!"
+    - echo "Развертывание завершено!"
   dependencies:
     - build-job
   only:
